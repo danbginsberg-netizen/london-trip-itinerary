@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family London Trip</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; }
+        .group-color-green { background-color: #d1fae5; }
+        .group-color-blue { background-color: #dbeafe; }
+        .group-color-red { background-color: #fee2e2; }
+        .group-color-yellow { background-color: #fef9c3; }
+        .group-color-purple { background-color: #e9d5ff; }
+        .accordion-content { display: none; overflow: hidden; }
+        .accordion-item { cursor: pointer; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-5xl">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-gray-900 mb-2">London Family Adventure</h1>
+            <p class="text-lg md:text-xl text-gray-600">August 24 - September 2, 2025</p>
+        </header>
+
+        <section class="bg-white p-6 rounded-xl shadow-lg mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">Booking Information</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-700">Flights</h3>
+                    <p><strong>Outbound:</strong> Delta DL5990, Sun, Aug 24, JFK to LHR</p>
+                    <p><strong>Return:</strong> Delta DL5993, Tue, Sep 2, LHR to JFK</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-700">Accommodation</h3>
+                    <p>Magical & Charming 8 rooms Covent Garden TownHouse</p>
+                    <p><a href="https://www.airbnb.com/rooms/26351214" class="text-blue-600 hover:underline" target="_blank">Covent Garden, London</a></p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-700">Erin's Dorm</h3>
+                    <p>Chapter Spitalfields</p>
+                    <p><a href="https://maps.app.goo.gl/yX3bU2Q9J57LdM1K7" class="text-blue-600 hover:underline" target="_blank">9 Frying Pan Alley, London E1 7HS</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-6 rounded-xl shadow-lg mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">Detailed Itinerary</h2>
+            <p class="text-gray-600 mb-6">Click on any day to see the full schedule and links to activities.</p>
+            <div id="itinerary-list"></div>
+        </section>
+
+        <section class="bg-white p-6 rounded-xl shadow-lg">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">Itinerary Summary Chart</h2>
+            <p class="text-gray-600 mb-4">Color Key: <span class="font-bold text-green-600">🟢 All Family</span>, <span class="font-bold text-yellow-600">🟡 Dan/Kate/Miles/Lily</span>, <span class="font-bold text-red-600">🔴 Owen/Ryan</span>, <span class="font-bold text-purple-600">🟣 Kate/Erin</span></p>
+            <div class="overflow-x-auto">
+                <table class="min-w-full table-auto border-collapse">
+                    <thead>
+                        <tr class="bg-gray-200 text-gray-700">
+                            <th class="px-4 py-2 text-left">Day</th>
+                            <th class="px-4 py-2 text-left">Date</th>
+                            <th class="px-4 py-2 text-left">Morning</th>
+                            <th class="px-4 py-2 text-left">Early Afternoon</th>
+                            <th class="px-4 py-2 text-left">Late Afternoon</th>
+                            <th class="px-4 py-2 text-left">Evening</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200 group-color-green">
+                            <td class="px-4 py-2">1</td>
+                            <td class="px-4 py-2">Aug 24</td>
+                            <td class="px-4 py-2">🟢 Travel Day</td>
+                            <td class="px-4 py-2"></td>
+                            <td class="px-4 py-2"></td>
+                            <td class="px-4 py-2"></td>
+                        </tr>
+                        <tr class="border-b border-gray-200 group-color-green">
+                            <td class="px-4 py-2">2</td>
+                            <td class="px-4 py-2">Aug 25</td>
+                            <td class="px-4 py-2">🟢 Arrive at LHR & Settle In</td>
+                            <td class="px-4 py-2">🟢 **Tower of London**</td>
+                            <td class="px-4 py-2">🟢 **Crown Jewels Tour**</td>
+                            <td class="px-4 py-2">🟢 **Tower Bridge Walk & Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-4 py-2">3</td>
+                            <td class="px-4 py-2">Aug 26</td>
+                            <td class="px-4 py-2">🟢 **Changing of the Guard**</td>
+                            <td class="px-4 py-2 group-color-yellow">🟡 **London Transport Museum**</td>
+                            <td class="px-4 py-2 group-color-red">🔴 **Imperial War Museum**</td>
+                            <td class="px-4 py-2 group-color-green">🟢 **Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-4 py-2">4</td>
+                            <td class="px-4 py-2">Aug 27</td>
+                            <td class="px-4 py-2 group-color-yellow">🟡 **St. James's Park**</td>
+                            <td class="px-4 py-2 group-color-red">🔴 **British Museum**</td>
+                            <td class="px-4 py-2 group-color-green">🟢 **Video Game Arcade**</td>
+                            <td class="px-4 py-2 group-color-green">🟢 **Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 group-color-green">
+                            <td class="px-4 py-2">5</td>
+                            <td class="px-4 py-2">Aug 28</td>
+                            <td class="px-4 py-2">🟢 **London Eye**</td>
+                            <td class="px-4 py-2">🟢 **Shopping/Borough Market**</td>
+                            <td class="px-4 py-2">🟢 **West End Show**</td>
+                            <td class="px-4 py-2">🟢 **Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-4 py-2">6</td>
+                            <td class="px-4 py-2">Aug 29</td>
+                            <td class="px-4 py-2">🟢 **Football Stadium Tour**</td>
+                            <td class="px-4 py-2 group-color-purple">🟣 **Dorm Shopping**</td>
+                            <td class="px-4 py-2 group-color-yellow">🟡🔴 **Day Trip**</td>
+                            <td class="px-4 py-2 group-color-purple">🟣 **Shopping**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 group-color-green">
+                            <td class="px-4 py-2">7</td>
+                            <td class="px-4 py-2">Aug 30</td>
+                            <td class="px-4 py-2">🟢 **British Museum**</td>
+                            <td class="px-4 py-2">🟢 **British Museum**</td>
+                            <td class="px-4 py-2">🟢 **Free Time**</td>
+                            <td class="px-4 py-2">🟢 **Farewell Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-4 py-2">8</td>
+                            <td class="px-4 py-2">Sep 1</td>
+                            <td class="px-4 py-2 group-color-purple">🟣 **Erin's Move-in**</td>
+                            <td class="px-4 py-2 group-color-purple">🟣 **Dorm Setup**</td>
+                            <td class="px-4 py-2 group-color-yellow">🟡🔴 **Final Outing**</td>
+                            <td class="px-4 py-2 group-color-green">🟢 **Final Dinner**</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 group-color-green">
+                            <td class="px-4 py-2">9</td>
+                            <td class="px-4 py-2">Sep 2</td>
+                            <td class="px-4 py-2">🟢 **Depart LHR**</td>
+                            <td class="px-4 py-2">🟢 **Flight Home**</td>
+                            <td class="px-4 py-2"></td>
+                            <td class="px-4 py-2"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const itinerary = [
+            {
+                day: 'Day 1', date: 'Sun, Aug 24',
+                events: [
+                    { time: 'Travel Day', title: '🟢 Travel Day', description: 'Your family will be traveling on this day from JFK to LHR.' }
+                ]
+            },
+            {
+                day: 'Day 2', date: 'Mon, Aug 25',
+                events: [
+                    { time: 'Morning', title: '🟢 Arrive and Settle In', description: 'Arrive at <a href="https://www.heathrow.com/" class="text-blue-600 hover:underline" target="_blank">London Heathrow (LHR)</a>. Take a pre-booked car service to your Airbnb. Settle into the townhouse.' },
+                    { time: 'Early Afternoon', title: '🟢 Tower of London', description: 'Head to the <a href="https://www.hrp.org.uk/tower-of-london/" class="text-blue-600 hover:underline" target="_blank">Tower of London</a>. Everyone can see the famous <a href="https://www.hrp.org.uk/tower-of-london/history-and-stories/the-crown-jewels/" class="text-blue-600 hover:underline" target="_blank">Crown Jewels</a>.' },
+                    { time: 'Late Afternoon', title: '🟢 Tower Bridge Walk', description: 'Walk across the iconic <a href="https://www.towerbridge.org.uk/" class="text-blue-600 hover:underline" target="_blank">Tower Bridge</a> and experience the glass walkway for unique views of the city.' },
+                    { time: 'Evening', title: '🟢 Dinner in Covent Garden', description: 'Enjoy dinner as a family in the lively <a href="https://www.coventgarden.london/" class="text-blue-600 hover:underline" target="_blank">Covent Garden</a> area.' }
+                ]
+            },
+            {
+                day: 'Day 3', date: 'Tue, Aug 26',
+                events: [
+                    { time: 'Morning', title: '🟢 Changing of the Guard', description: 'The entire family will go to <a href="https://www.royal.uk/royal-residences-buckingham-palace" class="text-blue-600 hover:underline" target="_blank">Buckingham Palace</a> to witness the <a href="https://changing-guard.com/" class="text-blue-600 hover:underline" target="_blank">Changing of the Guard</a> ceremony.' },
+                    { time: 'Afternoon', title: '🟡 London Transport Museum & 🔴 Imperial War Museum', description: '<strong>Dan, Kate, Miles, and Lily:</strong> Visit the <a href="https://www.ltmuseum.co.uk/" class="text-blue-600 hover:underline" target="_blank">London Transport Museum</a>. <strong>Owen and Ryan:</strong> Visit the <a href="https://www.iwm.org.uk/visits/iwm-london" class="text-blue-600 hover:underline" target="_blank">Imperial War Museum</a> or the <a href="https://www.iwm.org.uk/visits/churchill-war-rooms" class="text-blue-600 hover:underline" target="_blank">Churchill War Rooms</a>.' },
+                    { time: 'Evening', title: '🟢 Regroup for Dinner', description: 'Regroup for dinner and share stories about the day.' }
+                ]
+            },
+            {
+                day: 'Day 4', date: 'Wed, Aug 27',
+                events: [
+                    { time: 'Morning', title: '🟡 Parks & 🔴 Museums', description: '<strong>Dan, Kate, Miles, and Lily:</strong> Spend time in <a href="https://www.royalparks.org.uk/parks/st-jamess-park" class="text-blue-600 hover:underline" target="_blank">St. James\'s Park</a>. <strong>Owen and Ryan:</strong> Visit the <a href="https://www.britishmuseum.org/" class="text-blue-600 hover:underline" target="_blank">British Museum</a> together.' },
+                    { time: 'Afternoon', title: '🟢 All-Family Arcade Day', description: 'Enjoy a day at a video game arcade like <a href="https://nq64.co.uk/soho" class="text-blue-600 hover:underline" target="_blank">NQ64 Soho</a> or <a href="https://www.fourquarters.bar/" class="text-blue-600 hover:underline" target="_blank">Four Quarters London Bridge</a>.' },
+                    { time: 'Evening', title: '🟢 Dinner', description: 'Another night for the family to choose their own dining options or enjoy a home-cooked meal at the Airbnb.' }
+                ]
+            },
+            {
+                day: 'Day 5', date: 'Thu, Aug 28',
+                events: [
+                    { time: 'Morning', title: '🟢 London Eye', description: 'The whole family will visit the <a href="https://www.londoneye.com/" class="text-blue-600 hover:underline" target="_blank">London Eye</a> for a panoramic view of the city.' },
+                    { time: 'Afternoon', title: '🟢 Shopping/Borough Market', description: 'The family can split up to explore areas like the shops in <a href="https://www.oxfordstreet.co.uk/" class="text-blue-600 hover:underline" target="_blank">Oxford Street</a> or the famous <a href="https://boroughmarket.org.uk/" class="text-blue-600 hover:underline" target="_blank">Borough Market</a>.' },
+                    { time: 'Evening', title: '🟢 West End Show', description: 'Everyone can enjoy dinner before catching a West End show.' }
+                ]
+            },
+            {
+                day: 'Day 6', date: 'Fri, Aug 29',
+                events: [
+                    { time: 'Morning', title: '🟢 Football Stadium Tour', description: 'The entire family will do a football stadium tour. You can choose a tour of a famous London stadium like <a href="https://www.wembleystadium.com/tours" class="text-blue-600 hover:underline" target="_blank">Wembley Stadium</a> or <a href="https://www.arsenal.com/tours" class="text-blue-600 hover:underline" target="_blank">Emirates Stadium</a>.' },
+                    { time: 'Afternoon', title: '🟣 Dorm Shopping', description: 'Kate and Erin will have a shopping day for Erin\'s dorm room essentials in London\'s major shopping districts.' },
+                    { time: 'Evening', title: '🟢 Dinner', description: 'Everyone regroups for a relaxed evening.' }
+                ]
+            },
+            {
+                day: 'Day 7', date: 'Sat, Aug 30',
+                events: [
+                    { time: 'Morning', title: '🟢 Free Time', description: 'Enjoy a leisurely morning and revisit a favorite attraction or neighborhood from earlier in the trip.' },
+                    { time: 'Afternoon', title: '🟢 British Museum', description: 'The whole family can visit the <a href="https://www.britishmuseum.org/" class="text-blue-600 hover:underline" target="_blank">British Museum</a> together.' },
+                    { time: 'Evening', title: '🟢 Farewell Dinner', description: 'A final dinner as a family to celebrate your trip and Erin\'s new adventure.' }
+                ]
+            },
+            {
+                day: 'Day 8', date: 'Sun, Sep 1',
+                events: [
+                    { time: 'Morning', title: '🟣 Move-in Day!', description: 'Kate and Erin will handle the move-in process at <a href="https://maps.app.goo.gl/yX3bU2Q9J57LdM1K7" class="text-blue-600 hover:underline" target="_blank">Chapter Spitalfields</a>.' },
+                    { time: 'Afternoon', title: '🟡🔴 Final Outing', description: 'Dan, Miles, Owen, and Ryan can have a farewell lunch and a final London outing.' },
+                    { time: 'Evening', title: '🟢 Final Dinner', description: 'The family can meet for a final meal together before packing and preparing for your departure.' }
+                ]
+            },
+            {
+                day: 'Day 9', date: 'Mon, Sep 2',
+                events: [
+                    { time: 'Morning', title: '🟢 Departure', description: 'All but Erin will head to <a href="https://www.heathrow.com/" class="text-blue-600 hover:underline" target="_blank">London Heathrow (LHR)</a> for your flight home.' }
+                ]
+            }
+        ];
+
+        const itineraryList = document.getElementById('itinerary-list');
+
+        function renderItinerary() {
+            itinerary.forEach((day, index) => {
+                const dayItem = document.createElement('div');
+                dayItem.className = 'accordion-item p-4 mb-2 bg-gray-50 rounded-lg shadow-sm';
+                dayItem.innerHTML = `<h3 class="text-lg font-bold text-gray-800">${day.day} - ${day.date}</h3>`;
+                
+                const content = document.createElement('div');
+                content.className = 'accordion-content p-2 mt-2 border-t border-gray-200';
+                
+                day.events.forEach(event => {
+                    content.innerHTML += `
+                        <div class="my-3">
+                            <p class="font-bold text-gray-700">${event.time}: ${event.title}</p>
+                            <p class="text-gray-600">${event.description}</p>
+                        </div>
+                    `;
+                });
+                
+                dayItem.appendChild(content);
+                itineraryList.appendChild(dayItem);
+                
+                dayItem.addEventListener('click', () => {
+                    const isActive = dayItem.classList.toggle('bg-gray-200');
+                    if (isActive) {
+                        content.style.display = 'block';
+                    } else {
+                        content.style.display = 'none';
+                    }
+                });
+            });
+        }
+        
+        renderItinerary();
+    </script>
+</body>
+</html>
