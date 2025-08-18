@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Family Trip Brochure</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e2e8f0; /* Gray background */
+        }
+        .page {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+        }
+        .icon-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #3b82f6; /* Blue */
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .icon-box.red { background-color: #ef4444; }
+        .icon-box.green { background-color: #22c55e; }
+        .icon-box.purple { background-color: #8b5cf6; }
+        .icon-box.yellow { background-color: #f59e0b; }
+    </style>
+</head>
+<body class="bg-slate-100 p-4">
+
+    <!-- Page 1: What to Pack -->
+    <div class="page mb-8">
+        <h1 class="text-4xl font-bold text-center mb-10 text-slate-800">London Trip: What to Pack</h1>
+        <p class="text-center text-lg text-slate-600 mb-8">The golden rule for London's famously unpredictable weather? Layers are your best friend!</p>
+
+        <!-- Weather Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box red mr-4">
+                <i class="fas fa-cloud-rain"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Weather is Unpredictable</h2>
+                <p class="text-slate-500">Expect frequent rain and fog, even in warmer months. Pack layers for any season to adapt to changing conditions.</p>
+            </div>
+        </div>
+        
+        <!-- Clothing Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box green mr-4">
+                <i class="fas fa-tshirt"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Clothing</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Comfortable, practical, classic clothing that can be layered.</li>
+                    <li>Jeans are a year-round staple.</li>
+                    <li>Short- and long-sleeve tops, sweaters, and a warm, rainproof jacket.</li>
+                    <li>Thermal layers are recommended for colder months.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Shoes Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box purple mr-4">
+                <i class="fas fa-shoe-prints"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Shoes</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Comfort is paramount for all the walking you'll do.</li>
+                    <li>Sneakers and flats for warmer months.</li>
+                    <li>Waterproof boots (like Chelsea boots) for damp weather.</li>
+                    <li>Make sure they are broken in!</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Toiletries & Medication Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box yellow mr-4">
+                <i class="fas fa-pills"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Toiletries & Medication</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Bring travel-sized toiletries for immediate use; buy basics locally.</li>
+                    <li>Pack your own washcloth, as not all UK hotels provide them.</li>
+                    <li>Bring a three-month supply of prescription medication with a doctor's letter.</li>
+                    <li>Over-the-counter meds are readily available.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Electronics Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box red mr-4">
+                <i class="fas fa-plug"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Electronics & Bags</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Pack a laptop/charger, phone/charger, portable charger, and headphones.</li>
+                    <li>A **Type G travel adapter** is essential.</li>
+                    <li>A duffel bag or backpack is useful for day trips.</li>
+                    <li>Avoid oversized, heavy luggage on public transport.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Do NOT Pack Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box red mr-4">
+                <i class="fas fa-times-circle"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Items to Avoid</h2>
+                <p class="text-slate-500">Leave these at home: Airfryers, toasters, kettles, fans, uncertified extension cords, firearms, marijuana (illegal), knives, mace/pepper spray, and tasers.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 2: Things to Do -->
+    <div class="page">
+        <h1 class="text-4xl font-bold text-center mb-10 text-slate-800">London with Teens: What to Do!</h1>
+        <p class="text-center text-lg text-slate-600 mb-8">From immersive games to iconic sights, London has a range of activities that will appeal to any teenager.</p>
+
+        <!-- Immersive Experiences -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box green mr-4">
+                <i class="fas fa-gamepad"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Immersive & Fun</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>**WeJam:** A rockstar experience where you play and record a song.</li>
+                    <li>**Electric Shuffle:** Fast-paced interactive shuffleboard.</li>
+                    <li>Mini-golf at **Swingers** or **Junkyard Golf**.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Cultural & Educational with a Twist -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box purple mr-4">
+                <i class="fas fa-landmark"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Culture with a Twist</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>**Churchill War Rooms:** A thrilling journey into WWII history.</li>
+                    <li>**Tate Modern:** Extensive art collection with engaging exhibits.</li>
+                    <li>**Museum of London Docklands:** Historical insights with interactive displays.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Sports Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box yellow mr-4">
+                <i class="fas fa-futbol"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Sports Fanatics</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Football (soccer) stadium tours at **Wembley, Tottenham Hotspur,** or **Arsenal**.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Entertainment Section -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box red mr-4">
+                <i class="fas fa-theater-masks"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Entertainment</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Catch a **West End Show** from family-friendly musicals to mature productions.</li>
+                    <li>See a movie at a **Leicester Square cinema**.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Unique Sightseeing -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box green mr-4">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Unique Sightseeing</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>A high-speed **Thames Rocket** boat ride.</li>
+                    <li>Climbing the **O2 roof** or visiting **The View from The Shard** for panoramic views.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Foodie Adventures & Exploration -->
+        <div class="flex items-start mb-6">
+            <div class="icon-box purple mr-4">
+                <i class="fas fa-utensils"></i>
+            </div>
+            <div>
+                <h2 class="text-2xl font-semibold mb-1 text-slate-700">Foodie & Explorer</h2>
+                <ul class="list-disc list-inside space-y-1 text-slate-500">
+                    <li>Explore vibrant food markets like **Borough Market** or **Seven Dials Market**.</li>
+                    <li>Try Indian-style curry on **Brick Lane**.</li>
+                    <li>Stroll along the **Southbank** for street performers.</li>
+                    <li>Check out **East London** for street art and vintage shops.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
